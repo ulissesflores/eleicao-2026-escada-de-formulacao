@@ -41,6 +41,10 @@ jobs:
       - name: Full replication (gate -> tests -> provenance)
         run: python run_all.py
 
+      # Fora do selo (tests/*.py é selado): arte e READMEs travados aos CSVs; ver ADR 0003.
+      - name: README art and five-language README (locked to the data)
+        run: python -m unittest discover -s tests_readme
+
   lint:
     runs-on: ubuntu-latest
     timeout-minutes: 10
