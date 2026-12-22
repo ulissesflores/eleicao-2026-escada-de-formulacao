@@ -16,6 +16,7 @@ do pedido — e deixa cada linha conferível contra a página do relatório de o
 [![Testes: 30 passando](https://img.shields.io/badge/testes-30_passando-brightgreen.svg)](tests/)
 [![Reproduzível: cadeia SHA-256](https://img.shields.io/badge/reproduz%C3%ADvel-cadeia_SHA--256-blueviolet.svg)](output/hash-chain.md)
 [![CI](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18561/badge)](https://www.bestpractices.dev/projects/18561)
 
 </div>
 
