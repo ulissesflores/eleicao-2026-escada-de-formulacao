@@ -3,12 +3,18 @@ no Brasil (2026)
 Copyright 2026 Carlos Ulisses Flores
 
 Licenças:
-- Código (run_all.py, make_provenance.py, data/checar-tabela.py, tests/): Apache-2.0
+- Código (run_all.py, make_provenance.py, data/checar-tabela.py, tests/, tests_readme/,
+  assets/brand/make_brand.py): Apache-2.0
   (LICENSES/Apache-2.0.txt; cópia também em LICENSE).
 - Régua e tabelas (REGUA.md, data/fontes.csv, data/instrumentos.csv,
-  data/tabela-codificada.csv) e documentação (README.md, REPRODUCIBILITY.md, ROADMAP.md,
-  CHANGELOG.md):
+  data/tabela-codificada.csv) e documentação (README*.md, REPRODUCIBILITY.md, ROADMAP.md,
+  CHANGELOG.md), mais as imagens SVG de assets/brand/ desenhadas por código e as gravações de
+  terminal de assets/demo/:
   CC BY 4.0 (LICENSES/CC-BY-4.0.txt).
+
+Marca do Codex Hash Research Laboratory (assets/brand/lab-lockup-light.png, arquivo original do
+laboratório, e assets/brand/lab-lockup-dark.png, derivado dele por assets/brand/make_brand.py
+--lockup): todos os direitos reservados; fora das licenças acima.
 
 Material de terceiros. As tabelas codificam, a partir de relatórios publicados, o enunciado
 dos prompts e a saída observada de cada sistema. Os relatórios de origem (ITS Rio, rodadas 1 a
