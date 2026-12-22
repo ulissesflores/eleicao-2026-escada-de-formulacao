@@ -18,6 +18,7 @@
 [![reproduzível: cadeia SHA-256](https://img.shields.io/badge/reproduz%C3%ADvel-cadeia_SHA--256-blueviolet.svg)](output/hash-chain.md)
 [![CI](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml)
 ![última coleta codificada 2026-08-21](https://img.shields.io/badge/%C3%BAltima%20coleta%20codificada-2026--08--21-c2410c)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18561/badge)](https://www.bestpractices.dev/projects/18561)
 
 </div>
 

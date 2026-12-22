@@ -22,6 +22,7 @@
 [![ניתן לשחזור: שרשרת SHA-256](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](output/hash-chain.md)
 [![CI](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/eleicao-2026-escada-de-formulacao/actions/workflows/ci.yml)
 ![האיסוף האחרון שקודד 2026-08-21](https://img.shields.io/badge/last%20collection%20coded-2026--08--21-c2410c)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18561/badge)](https://www.bestpractices.dev/projects/18561)
 
 </div>
 
