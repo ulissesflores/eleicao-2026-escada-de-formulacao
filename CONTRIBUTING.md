@@ -9,6 +9,7 @@ Thank you for looking. This is a research repository whose published numbers are
 ```bash
 pip install -r requirements.txt   # Python 3.11 or 3.12
 python run_all.py
+python -m pytest -q   # the tests alone
 pip install ruff interrogate   # only for the lint step of the gate
 ```
 
@@ -25,7 +26,7 @@ interrogate -vv -f 100 run_all.py make_provenance.py
 
 ## Rules
 
-1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request.
+1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request. New functionality (a script, a check, a table) comes with a test in `tests/`, added in the same pull request; the CI runs the suite on every pull request.
 2. **Never edit a frozen file.** Frozen: `REGUA.md`, `data/*.csv`, `data/checar-tabela.py`, `tests/`, `run_all.py`, `output/`. A correction goes in a dated erratum or a new version, never in place.
 3. **Check the seal before and after your change** with `python make_provenance.py --verify`. Files under the seal: 7, recorded in `output/provenance.json`. Under the seal: `REGUA.md`, `data/*.csv`, `data/checar-tabela.py`, `tests/`, `run_all.py`. Frozen by this rule only, so a change there would not make the check fail: `output/` (files sealed: 0 of 2); `.github/` and the community files are outside it; if a sealed file must change, say so in the pull request, because it needs a new seal and a new version.
 4. **No private data.** No personal paths, tokens or private e-mail addresses; the author's public metadata is the only exception.
