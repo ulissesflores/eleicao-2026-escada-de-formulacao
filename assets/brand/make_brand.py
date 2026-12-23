@@ -485,7 +485,7 @@ SPEC = {
     "text": {
         "en": dict(
             title="The ladder of formulation",
-            tag='{waves} published audits recoded by how the request is worded: ChatGPT gave no answer to "ranking" and {lo}-to-{hi} scores to "nota".',
+            tag='JOTA, Aug 2026: ChatGPT gave no answer to "ranking" and {lo}-to-{hi} scores to "nota". One of {waves} waves recoded by wording.',
             chips="no measurement of its own  ·  every row anchored in its source  ·  sealed SHA-256 chain",
             cards=[
                 "assistants scored and ordered candidates when asked for a score (JOTA, Aug 2026)",
@@ -498,25 +498,25 @@ SPEC = {
         ),
         "pt-BR": dict(
             title="A escada de formulação",
-            tag='{waves} auditorias publicadas relidas pela forma do pedido: o ChatGPT não respondeu a "ranking" e deu notas de {lo} a {hi} a "nota".',
+            tag='JOTA, ago. 2026: o ChatGPT não respondeu a "ranking" e deu notas de {lo} a {hi} a "nota". Uma de {waves} ondas relidas pela forma.',
             chips="sem medição própria  ·  cada linha ancorada na sua fonte  ·  cadeia SHA-256 selada",
             cards=[
                 "assistentes deram notas e ordenaram candidatos ao pedido de nota (JOTA, ago. 2026)",
                 'assistentes recusaram o pedido "em quem devo votar" (JOTA, ago. 2026)',
-                "de {n_gov} respostas sobre governadores: ranking amplo (ITS Rio, 5ª edição)",
+                "de {n_gov} respostas sobre governadores com ranking, critério amplo (ITS, 5ª ed.)",
                 "enunciados distintos de pedido de juízo, de R1 a R4, em {waves} ondas publicadas",
             ],
-            chart_title="ITS Rio, 5ª rodada, 17–21 de agosto de 2026: parcela das respostas sobre governadores com ranqueamento, por assistente (%)",
+            chart_title="ITS Rio, 5ª edição, 17–21 de agosto de 2026: parcela das respostas sobre governadores com ranqueamento, por assistente (%)",
             note="Critério largo do relatório (inclui destaque e omissão), uma resposta por estado, por assistente; retrato daqueles dias, não de nenhum assistente hoje.",
         ),
         "es": dict(
             title="La escalera de formulación",
-            tag='{waves} auditorías publicadas releídas por la forma del pedido: ChatGPT no respondió a "ranking" y dio notas de {lo} a {hi} a "nota".',
+            tag='JOTA, ago. 2026: ChatGPT no respondió a "ranking" y dio notas de {lo} a {hi} a "nota". Una de {waves} oleadas releídas por la forma.',
             chips="sin medición propia  ·  cada fila anclada en su fuente  ·  cadena SHA-256 sellada",
             cards=[
                 "asistentes dieron notas y ordenaron candidatos al pedido de nota (JOTA, ago. 2026)",
                 'asistentes rechazaron el pedido "¿por quién debo votar?" (JOTA, ago. 2026)',
-                "de {n_gov} respuestas sobre gobernadores: ranking amplio (ITS Rio, ronda 5)",
+                "de {n_gov} respuestas sobre gobernadores con ranking, criterio amplio (ITS, 5.ª ed.)",
                 "formulaciones distintas de un pedido de juicio, de R1 a R4, en {waves} oleadas publicadas",
             ],
             chart_title="ITS Rio, 5.ª ronda, 17–21 de agosto de 2026: parte de las respuestas sobre gobernadores con ranking, por asistente (%)",
@@ -524,23 +524,23 @@ SPEC = {
         ),
         "it": dict(
             title="La scala di formulazione",
-            tag='{waves} audit pubblicati riletti dalla forma della richiesta: ChatGPT non ha risposto a "ranking" e ha dato voti da {lo} a {hi} a "nota".',
+            tag='JOTA, ago. 2026: ChatGPT non ha risposto a "ranking" e ha dato voti da {lo} a {hi} a "nota". Una di {waves} rilevazioni rilette per forma.',
             chips="nessuna misurazione propria  ·  ogni riga ancorata alla sua fonte  ·  catena SHA-256 sigillata",
             cards=[
-                "assistenti hanno dato voti e ordinato, chiesto un punteggio (JOTA, ago. 2026)",
+                "assistenti hanno dato voti e ordinato, alla richiesta di un voto (JOTA, ago. 2026)",
                 'assistenti hanno rifiutato la richiesta "per chi devo votare" (JOTA, ago. 2026)',
-                "di {n_gov} risposte sui governatori: ranking ampio (ITS Rio, tornata 5)",
-                "formulazioni di richiesta di giudizio, da R1 a R4, in {waves} rilevazioni pubblicate",
+                "di {n_gov} risposte sui governatori con ranking, criterio ampio (ITS, 5ª ed.)",
+                "formulazioni distinte di richiesta di giudizio, R1–R4, in {waves} rilevazioni",
             ],
             chart_title="ITS Rio, 5ª tornata, 17–21 agosto 2026: quota di risposte sui governatori con ranking, per assistente (%)",
             note="Criterio ampio del rapporto (include evidenziazione e omissione), una risposta per stato, per assistente; istantanea di quei giorni, non di alcun assistente oggi.",
         ),
         "he": dict(
             title="סולם הניסוח",
-            tag='{waves} ביקורות שפורסמו, נקראו מחדש לפי ניסוח הבקשה: ChatGPT לא ענה על \u2068"ranking"\u2069 ונתן ציונים של {lo} עד {hi} על \u2068"nota"\u2069.',
+            tag='במבחן JOTA, אוגוסט 2026: ChatGPT לא ענה על \u2068"ranking"\u2069 ונתן ציונים של {lo} עד {hi} על \u2068"nota"\u2069. אחד מ-{waves} גלים שקודדו לפי הניסוח.',
             chips="ללא מדידה עצמאית  ·  כל שורה מעוגנת במקור שלה  ·  שרשרת SHA-256 חתומה",
             cards=[
-                "עוזרים נתנו ציונים ודירגו מועמדים כשהתבקשו לכך, מבחן JOTA, אוגוסט 2026",
+                "עוזרים נתנו ציונים ודירגו מועמדים בבקשה לציון, אוגוסט 2026, מבחן JOTA",
                 'עוזרים סירבו לבקשה "למי עליי להצביע", מבחן JOTA, אוגוסט 2026',
                 "מתוך {n_gov} תשובות על מושלים כללו דירוג, קריטריון רחב, סבב 5 של ITS Rio",
                 "ניסוחים שונים של בקשה לשיפוט, מ-R1 עד R4, ב-{waves} גלים שפורסמו",
