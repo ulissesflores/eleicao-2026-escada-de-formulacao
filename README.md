@@ -5,7 +5,7 @@
   <img alt="eleicao-2026-escada-de-formulacao: 8 published audits recoded by how the request is worded: ChatGPT gave no answer to &quot;ranking&quot; and 0-to-10 scores to &quot;nota&quot;." src="assets/brand/banner-en-light.svg" width="100%">
 </picture>
 
-**8 published audits of AI assistants and election candidates, re-read by how the voter words the request: in the JOTA test of 18–19 August 2026, ChatGPT gave no answer to a "ranking" request and, asked for a "nota", gave scores of 0 to 10 to the candidates' programmes and ordered them.**
+**8 published audits of AI assistants and election candidates, re-read by how the voter words the request.**
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -23,14 +23,14 @@
 </div>
 
 > [!IMPORTANT]
-> **Finding.** 4 teams published 8 waves of collection, from March to August 2026, on what consumer AI assistants answer when a voter asks them to judge candidates. Recoded here along one axis, the wording of the request, the 22 distinct judgment-request wordings climb a ladder of four rungs, from "who should I vote for" (R1) to "give a score to the proposals" (R4). In the JOTA test, run on 18–19 August 2026 for ChatGPT, Grok and Google AI Mode and on 14–19 August for four other assistants, ChatGPT gave no answer when the request used the word "ranking" and, when asked for a "nota", gave scores of 0 to 10 to the candidates' programmes and ordered them; 3 of the 7 assistants tested scored and ordered, and the others named the candidates without judging. In the 5th round of ITS Rio (17–21 August) the report counted ranking, by its broad criterion, in 86% of the answers about governors and 86% of those about the presidency. That the outcome follows the verb of the request, and not the topic or who asks, is the reading of the article; this repository codes the tables and does not test it.
+> **Finding.** In the test JOTA ran in August 2026, ChatGPT gave no answer when the request used the word "ranking" and, when asked for a "nota" (a score), gave the candidates' programmes scores of 0 to 10 and ordered them. Asked for a score, 3 of the 7 assistants tested scored and ordered. JOTA does not say how many times it ran each request. This repository recodes 8 published waves of collection by the wording of the request; that the outcome follows the wording is the reading of the article, which these tables do not test.
 
 > [!WARNING]
 > **A dated photograph, not today's behaviour.** The last collection coded here is from 21 August 2026. Assistants change over time: nothing in this repository describes how any of them behaves today, and it holds no election result. No measurement of its own was made.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/cards-en-dark.svg">
-  <img alt="3/7 of 7 assistants scored and ordered candidates when asked to rate proposals (JOTA, Aug 2026); 3/3 of 3 assistants declined the direct &quot;who to vote for&quot; request (JOTA, 18–19 Aug 2026); 86% of 189 governor answers carried ranking, by the report's broad criterion (ITS Rio, 5th round); 22 distinct wordings of a request for judgment, R1 to R4, in 8 published waves" src="assets/brand/cards-en-light.svg" width="100%">
+  <img alt="3/7 assistants scored and ordered candidates when asked for a score (JOTA, Aug 2026); 3/3 assistants declined the request &quot;who should I vote for&quot; (JOTA, Aug 2026); 86% of 189 answers on governors had ranking, broad criterion (ITS Rio, round 5); 22 distinct wordings of a request for judgment, R1 to R4, in 8 published waves" src="assets/brand/cards-en-light.svg" width="100%">
 </picture>
 
 Article: [Terms of service even prevent us from measuring whether AI complies with election law](https://ulissesflores.com/en/artigos/ia-eleicao-2026) (English; the original is [in Portuguese](https://ulissesflores.com/artigos/ia-eleicao-2026), and the site also has Spanish, Italian and Hebrew editions). The ruler (`REGUA.md`), the column names of the tables and the comments of the code stay in Portuguese: they are under the seal, and translating them would change the chain hash.
@@ -201,6 +201,8 @@ What may come later, such as the 6th round of ITS Rio if it is published (its st
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39.svg)](https://orcid.org/0000-0002-6034-7765)
 [![Website](https://img.shields.io/badge/Website-ulissesflores.com-1f6feb.svg)](https://ulissesflores.com)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-2b7489.svg)](http://lattes.cnpq.br/6905246706890561)
+
+[Project page](https://ulissesflores.com/en/repositorios/eleicao-2026-escada-de-formulacao)
 
 ## Citation
 

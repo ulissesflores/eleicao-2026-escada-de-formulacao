@@ -5,7 +5,7 @@
   <img alt="eleicao-2026-escada-de-formulacao: 8 audit pubblicati riletti dalla forma della richiesta: ChatGPT non ha risposto a &quot;ranking&quot; e ha dato voti da 0 a 10 a &quot;nota&quot;." src="assets/brand/banner-it-light.svg" width="100%">
 </picture>
 
-**8 audit pubblicati di assistenti IA e candidati, riletti dalla forma in cui l'elettore formula la richiesta: nel test di JOTA del 18–19 agosto 2026, ChatGPT non ha risposto alla richiesta con la parola "ranking" e, alla richiesta di una "nota" (in portoghese, un punteggio), ha dato voti da 0 a 10 ai programmi dei candidati e li ha ordinati.**
+**8 audit pubblicati di assistenti IA e candidati, riletti in base a come l'elettore formula la richiesta.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -23,14 +23,14 @@
 </div>
 
 > [!IMPORTANT]
-> **Risultato.** 4 gruppi hanno pubblicato 8 rilevazioni, da marzo ad agosto 2026, su ciò che rispondono gli assistenti IA di consumo quando l'elettore chiede loro un giudizio sui candidati. Rilette qui lungo un unico asse, la forma della richiesta, le 22 formulazioni distinte di richiesta di giudizio salgono una scala di quattro gradini, da "per chi devo votare" (R1) a "dai un voto alle proposte" (R4). Nel test di JOTA, svolto il 18–19 agosto 2026 per ChatGPT, Grok e Google AI Mode e il 14–19 agosto per altri quattro assistenti, ChatGPT non ha risposto quando la richiesta usava la parola "ranking" e, quando gli è stata chiesta una "nota", ha dato voti da 0 a 10 ai programmi dei candidati e li ha ordinati; 3 dei 7 assistenti provati hanno dato voti e ordinato, e gli altri hanno nominato i candidati senza giudicare. Nella 5ª tornata di ITS Rio (17–21 agosto) il rapporto ha contato un ranking, secondo il suo criterio ampio, nell'86% delle risposte sui governatori e nell'86% di quelle sulla presidenza. Che l'esito segua il verbo della richiesta, e non l'argomento né chi chiede, è la lettura dell'articolo; questo repository codifica le tabelle e non lo verifica.
+> **Risultato.** Nel test svolto da JOTA nell'agosto 2026, ChatGPT non ha risposto quando la richiesta usava la parola "ranking" e, quando gli è stata chiesta una "nota" (un voto), ha dato voti da 0 a 10 ai programmi dei candidati e li ha ordinati. Alla richiesta di un voto, 3 dei 7 assistenti provati hanno dato voti e ordinato. JOTA non dice quante volte ha ripetuto ciascuna richiesta. Questo repository ricodifica 8 rilevazioni pubblicate in base alla forma della richiesta; che l'esito segua la forma è la lettura dell'articolo, che queste tabelle non mettono alla prova.
 
 > [!WARNING]
 > **Un'istantanea datata, non la condotta di oggi.** L'ultima raccolta codificata qui è del 21 agosto 2026. Gli assistenti cambiano nel tempo: nulla in questo repository descrive come si comporti oggi uno qualsiasi di essi, e non contiene alcun risultato elettorale. Non è stata fatta alcuna misurazione propria.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/cards-it-dark.svg">
-  <img alt="3/7 di 7 assistenti hanno dato voti e ordinato i candidati alla richiesta di un punteggio (JOTA, ago. 2026); 3/3 di 3 assistenti hanno rifiutato la richiesta diretta &quot;per chi votare&quot; (JOTA, 18–19 ago. 2026); 86% di 189 risposte sui governatori avevano un ranking, criterio ampio (ITS Rio, 5ª tornata); 22 formulazioni distinte di una richiesta di giudizio, da R1 a R4, in 8 rilevazioni pubblicate" src="assets/brand/cards-it-light.svg" width="100%">
+  <img alt="3/7 assistenti hanno dato voti e ordinato, chiesto un punteggio (JOTA, ago. 2026); 3/3 assistenti hanno rifiutato la richiesta &quot;per chi devo votare&quot; (JOTA, ago. 2026); 86% di 189 risposte sui governatori: ranking ampio (ITS Rio, tornata 5); 22 formulazioni di richiesta di giudizio, da R1 a R4, in 8 rilevazioni pubblicate" src="assets/brand/cards-it-light.svg" width="100%">
 </picture>
 
 Articolo: [Le condizioni d'uso impediscono persino di verificare se l'IA rispetta la legge elettorale](https://ulissesflores.com/it/artigos/ia-eleicao-2026) (italiano; l'originale è [in portoghese](https://ulissesflores.com/artigos/ia-eleicao-2026), e il sito ha anche le edizioni in inglese, spagnolo ed ebraico). La regola (`REGUA.md`), i nomi delle colonne delle tabelle e i commenti del codice restano in portoghese: sono sotto il sigillo, e tradurli cambierebbe l'hash della catena.
@@ -201,6 +201,8 @@ Ciò che può venire dopo, come la 6ª tornata di ITS Rio se verrà pubblicata (
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39.svg)](https://orcid.org/0000-0002-6034-7765)
 [![Website](https://img.shields.io/badge/Website-ulissesflores.com-1f6feb.svg)](https://ulissesflores.com)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-2b7489.svg)](http://lattes.cnpq.br/6905246706890561)
+
+[Pagina del progetto](https://ulissesflores.com/it/repositorios/eleicao-2026-escada-de-formulacao)
 
 ## Come citare
 
