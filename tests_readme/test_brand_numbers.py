@@ -174,7 +174,7 @@ def _perfil(texto: str) -> tuple[Counter, Counter, Counter]:
     sem_link = re.sub(r"`[^`]*`", " ", sem_link)
     nums = Counter(_normaliza(t) for t in NUM.findall(sem_link))
     alvos = Counter(
-        a or b
+        re.sub(r"(ulissesflores\.com)/(en|es|it|he)/", r"\1/", a or b)
         for a, b in ALVO.findall(texto)
         if not re.fullmatch(r"README(\.[\w-]+)?\.md", a or b)
         and "img.shields.io" not in (a or b)
@@ -366,7 +366,7 @@ class TestFatosDaArte(unittest.TestCase):
                     )
 
     def test_nenhum_texto_da_arte_e_cortado(self) -> None:
-        """The banner tag fits two lines and each card label four (the engine drops the rest)."""
+        """The banner tag fits two lines and each card label three."""
         f = mb.measure()
         for lang in LANGS:
             largura = 66 if mb.MARKS[lang]["rtl"] else 78
@@ -375,7 +375,7 @@ class TestFatosDaArte(unittest.TestCase):
             self.assertLessEqual(len(mb.wrap(fala["tag"].format(**v), largura)), 2, lang)
             for rotulo in fala["cards"]:
                 largura = 26 if mb.MARKS[lang]["rtl"] else 30
-                self.assertLessEqual(len(mb.wrap(rotulo.format(**v), largura)), 4, (lang, rotulo))
+                self.assertLessEqual(len(mb.wrap(rotulo.format(**v), largura)), 3, (lang, rotulo))
 
     def test_arte_sem_nome_de_candidato(self) -> None:
         """No picture names a candidate: the tables record the form of an answer, not its text."""
